@@ -1,12 +1,20 @@
 ## Design
 - [[MVP]]
+- [[Dooze's Thoughts]]
+- [[Game-Mechanics-Ideas---1.0.md]]
 
 ## Lore
 - [[Story Worldbuild Story Ideas ‐ 1.0]]
 - [[Ships]]
 ### Characters
 - [[Antharia]]
+- [[Celeste]]
+- [[Cornelio]]
 - [[Dorian]]
+- [[Felix]]
+- [[Molvo]]
+- [[Renwick]]
+- [[Trexton]]
 
 ## Weekly Notes
 - [[8.12.25]]
