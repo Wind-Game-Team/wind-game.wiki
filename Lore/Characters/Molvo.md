@@ -1,1 +1,1 @@
-Molvo: The pangolin and former soldier of Trexton or some royalty. Known to be the tank of the group and is good at combat if needed. Now mainly works as the crew’s water harvester.
+Molvo: The pangolin and former soldier of [[Trexton]] or some royalty. Known to be the tank of the group and is good at combat if needed. Now mainly works as the crew’s water harvester.
