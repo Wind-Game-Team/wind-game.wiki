@@ -1,4 +1,4 @@
-[[Home]]
+##[[Home]]
 ## Design
 - [[MVP]]
 - [[Dooze's Thoughts]]
