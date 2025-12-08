@@ -2,6 +2,7 @@
 - [[MVP]]
 
 ## Lore
+- [[Story Worldbuild Story Ideas ‐ 1.0]]
 - [[Ships]]
 ### Characters
 - [[Antharia]]
