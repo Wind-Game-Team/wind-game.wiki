@@ -1,6 +1,5 @@
 ## Design
 - [[MVP]]
-- [[Mechanics/MVP]]
 
 ## Lore
 - [[Ships]]
@@ -9,4 +8,3 @@
 - [[Dorian]]
 
 ## Weekly Notes
-- [[MVP]]
