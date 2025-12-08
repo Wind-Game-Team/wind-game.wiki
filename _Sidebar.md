@@ -1,7 +1,7 @@
 ## Design
 - [[MVP]]
 - [[Dooze's Thoughts]]
-- [[Game-Mechanics-Ideas---1.0.md]]
+- [[Game Mechanics Ideas ‐ 1.0]]
 
 ## Lore
 - [[Story Worldbuild Story Ideas ‐ 1.0]]
