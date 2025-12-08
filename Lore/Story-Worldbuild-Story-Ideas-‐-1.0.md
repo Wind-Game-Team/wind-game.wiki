@@ -33,3 +33,27 @@ Fun note: there were historical plans for a nuclear powered airship/zeppelin and
 
 
 When it comes to characters, like I said we can change them, especially the names if y’all want. I just really enjoy thinking up potential characters. I like giving them names because it’s fun and shows their potential and sometimes even perfectly describes their personality I had in mind lol.
+
+Conclusion:
+So what are people’s thoughts? I literally just kind of spitballed these. Character creation is something I enjoy doing. Obviously with our game the art quality for the levels, worlds, and character design would be different and likely not as good, but throwing these out to give people an idea of what was going on in my mind.
+
+Again, I’m not set on these, and open to see how these are built on or altered. Or they might all turn human if we wanted to stick with humans (a human re-skin is easy for these as the character and concepts stay the same). Or everyone might want to scrap this entirely and opt for something else. But idk, animals felt fun.
+
+As for the story of the actual game, perhaps Renwick (or equivalent main character) is recruited into a group of friendly thieves. Missions could include: getting his sister’s cure, fetching items needed for the botanist or water harvester, stealing from the Baron, avenging his parents (if we go that way), etc. and then locations for these missions could be: Renwick’s home farm ship, the greenhouse ship, the trading base, a king’s castle, the black market ship, the Nebular Abyss, etc. I could go on but you see that there are a lot of possibilities.
+
+So let me know, do you like the setting/airship concept arts? Do you like the broad character ideas? Or is this too much lore and the game just needs to be a few levels a nameless character explores (hey, sometimes those games work too)? Comment your votes and I can update these metrics.
+
+🚢 - Like the ship concepts as a good mix of life in a postapocalyptic 
+🌩️ - Could use some alterations
+🦾 - More steampunk and metal, less postapocalyptic and overgrown
+🌿 - More green and overgrown, less dark and dreary metal
+[🚢: 4 | 🌩️: 0  | 🦾: 0 | 🌿: 0]
+
+
+🦊 - Like all or most of the characters as a starting point - let’s keep adding to their backgrounds
+🦒 - Like characters but want to see more (like a giraffe neck being long)
+🐽 - Like the characters but too many, maybe reduce (like a pig’s nose being short)
+🤖 - Let’s change their names
+👴 - Let’s make them human
+↪️ - Let’s go a different route entirely
+[🦊: 3 | 🦒: 2  | 🐽: 0 | 🤖: 0 | 👴: 0 | ↪️: 0]

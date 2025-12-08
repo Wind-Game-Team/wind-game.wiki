@@ -1,0 +1,1 @@
+Celeste: The sassy hedgehog lock picker, mechanic, and problem solver. She is a master at improvising, including famously using her own quills as lockpicks.
