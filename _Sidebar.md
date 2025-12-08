@@ -8,3 +8,4 @@
 - [[Dorian]]
 
 ## Weekly Notes
+- 8.12.25
