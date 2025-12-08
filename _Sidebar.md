@@ -3,9 +3,10 @@
 - [[Mechanics/MVP]]
 
 ## Lore
+- [[Ships]]
+### Characters
 - [[Antharia]]
 - [[Dorian]]
-- [[Ships]]
 
 ## Weekly Notes
 - [[MVP]]
