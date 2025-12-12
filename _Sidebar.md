@@ -18,5 +18,5 @@
 - [[Renwick]]
 - [[Trexton]]
 
-## Weekly Notes
+## [[Weekly Notes]]
 - [[8.12.25]]
